@@ -6,10 +6,11 @@ window.addEventListener("load", function() {
 });
 
 video = document.querySelector("#player1");
-document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
+
 
 document.querySelector("#play").addEventListener("click", function() {
 	video.play();
+	document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
 	//console.log("Play Video");
 });
 
