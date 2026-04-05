@@ -6,6 +6,7 @@ window.addEventListener("load", function() {
 });
 
 video = document.querySelector("#player1");
+document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
 
 document.querySelector("#play").addEventListener("click", function() {
 	video.play();
@@ -46,7 +47,7 @@ document.querySelector("#mute").addEventListener("click", function() {
 	}
 });
 
-document.querySelector("#slider").addEventListener("change", function() {
+document.querySelector("#slider").addEventListener("input", function() {
 	video.volume = this.value / 100;
 	document.querySelector("#volume").innerHTML = this.value + "%";
 });
